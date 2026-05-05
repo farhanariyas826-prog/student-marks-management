@@ -1,0 +1,15 @@
+# Student Marks Management System
+
+A menu-driven C program designed to manage student records efficiently using **Structures** and **File Handling**.
+
+## 🚀 Features
+* **Add Student Record:** Stores Roll Number, Name, and Marks for 3 subjects.
+* **Persistent Storage:** Saves data into `students.txt` so records are kept even after the program closes.
+* **Display All:** Shows a list of all students currently saved in the system.
+* **Rank List:** Automatically calculates total marks and displays students in descending order (Rank 1 is the highest).
+
+## 🛠️ How to Run
+1. Open your terminal or C compiler.
+2. Compile the code:
+   ```bash
+   gcc main.c -o main
